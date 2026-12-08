@@ -10,7 +10,8 @@ root.title("📚 Book Management System")
 root.geometry("800x600")
 
 # Background image
-bg_image = Image.open(r"D:\\College FCDS\\Samsung_projects\\Library_T1\\library_bg.jpg")
+import os
+bg_image = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "library_bg.jpg"))
 bg_image = bg_image.resize((800, 600))
 bg_photo = ImageTk.PhotoImage(bg_image)
 
